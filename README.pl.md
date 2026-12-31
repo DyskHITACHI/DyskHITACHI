@@ -2,7 +2,13 @@
 
 [English](README.md) · **Polski**
 
-Tworzę narzędzia do programowania na iPadzie, lokalnego wyszukiwania i druku 3D. Obecnie rozwijam sposób odtwarzania rzeczywistych części ze zdjęć i pomiarów.
+Programuję na iPadzie i projektuję części do druku 3D. Na tej stronie zebrałem narzędzia, których używam przy obu zadaniach.
+
+[**Zobacz mój pokój w Blenderze ↗**](https://dyskhitachi.github.io/kobra-s1-toolkit/?lang=pl)
+
+Obejrzyj dioramę, otwórz własny GLB albo przejdź do poradnika CAD. Podgląd działa bez konta.
+
+[<img src="https://raw.githubusercontent.com/DyskHITACHI/kobra-s1-toolkit/main/docs/diorama.webp" width="510" alt="Blender · 3D">](https://dyskhitachi.github.io/kobra-s1-toolkit/?lang=pl)
 
 ## Projekty
 

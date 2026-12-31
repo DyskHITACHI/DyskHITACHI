@@ -2,7 +2,13 @@
 
 **English** · [Polski](README.pl.md)
 
-I build tools for iPad development, local search and 3D printing. My current focus is taking a real part from measured photos to a model you can inspect before printing.
+I write code on an iPad and design parts for my 3D printer. These are the tools I use for both.
+
+[**See my room in Blender ↗**](https://dyskhitachi.github.io/kobra-s1-toolkit/)
+
+Browse the diorama, open your own GLB or try the CAD guide. No sign-in required.
+
+[<img src="https://raw.githubusercontent.com/DyskHITACHI/kobra-s1-toolkit/main/docs/diorama.webp" width="510" alt="Blender · 3D">](https://dyskhitachi.github.io/kobra-s1-toolkit/)
 
 ## Start with a project
 
