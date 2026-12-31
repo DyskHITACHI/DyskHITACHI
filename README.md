@@ -2,7 +2,11 @@
 
 **English** · [Polski](README.pl.md)
 
-I write code on an iPad and design parts for my 3D printer. These are the tools I use for both.
+I started working seriously on these projects in December 2026. My main project is **[T3Pad](https://github.com/DyskHITACHI/T3Pad)**, a Swift workspace for the days when my iPad is the only computer I have with me.
+
+[**Try the starter counter**](https://dyskhitachi.github.io/T3Pad/) · [Get the iPad build](https://github.com/DyskHITACHI/T3Pad/releases/latest) · [Talk to me](https://github.com/DyskHITACHI/T3Pad/discussions)
+
+I actively develop all five projects. If something breaks, open an issue in the relevant repository in English or Polish. Tell me what you tried and where it stopped working. Please keep keys and private data out of public reports.
 
 [**See my room in Blender ↗**](https://dyskhitachi.github.io/kobra-s1-toolkit/)
 

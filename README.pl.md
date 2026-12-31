@@ -2,7 +2,11 @@
 
 [English](README.md) · **Polski**
 
-Programuję na iPadzie i projektuję części do druku 3D. Na tej stronie zebrałem narzędzia, których używam przy obu zadaniach.
+W grudniu 2026 zacząłem intensywnie pracować nad tymi projektami. Najwięcej uwagi poświęcam **[T3Pad](https://github.com/DyskHITACHI/T3Pad/blob/main/README.pl.md)**. To aplikacja w Swift na dni, kiedy mam przy sobie tylko iPada.
+
+[**Wypróbuj licznik**](https://dyskhitachi.github.io/T3Pad/?lang=pl) · [Pobierz wersję na iPada](https://github.com/DyskHITACHI/T3Pad/releases/latest) · [Napisz do mnie](https://github.com/DyskHITACHI/T3Pad/discussions)
+
+Stale rozwijam wszystkie pięć projektów. Jeśli coś nie działa, otwórz zgłoszenie w odpowiednim repozytorium po polsku lub angielsku. Napisz, co próbujesz zrobić i na którym kroku pojawił się problem. Pomiń klucze i dane prywatne.
 
 [**Zobacz mój pokój w Blenderze ↗**](https://dyskhitachi.github.io/kobra-s1-toolkit/?lang=pl)
 
