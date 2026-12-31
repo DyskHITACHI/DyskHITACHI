@@ -16,4 +16,4 @@ I build tools for iPad development, local search and 3D printing. My current foc
 
 ## Try Scan to CAD
 
-Download the [standalone HTML guide](https://github.com/DyskHITACHI/kobra-s1-toolkit/blob/main/src/kobra_s1_toolkit/scan.html) and open it locally. Select **Load example**, then **Fusion prompt** or **Blender prompt**. No printer or API key is required to prepare a prompt.
+Download the [standalone HTML guide](https://github.com/DyskHITACHI/kobra-s1-toolkit/releases/download/v0.3.0/Scan-to-CAD.html) and open it locally. Select **Load example**, then **Fusion prompt** or **Blender prompt**. No printer or API key is required to prepare a prompt.

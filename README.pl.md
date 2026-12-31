@@ -16,4 +16,4 @@ Tworzę narzędzia do programowania na iPadzie, lokalnego wyszukiwania i druku 3
 
 ## Wypróbuj poradnik
 
-Pobierz [plik HTML](https://github.com/DyskHITACHI/kobra-s1-toolkit/blob/main/src/kobra_s1_toolkit/scan.html) i otwórz go lokalnie. Wybierz **Polski**, **Wstaw przykład**, a następnie **Prompt do Fusion** lub **Prompt do Blendera**. Przygotowanie promptu nie wymaga drukarki ani klucza API.
+Pobierz [plik HTML](https://github.com/DyskHITACHI/kobra-s1-toolkit/releases/download/v0.3.0/Scan-to-CAD.html) i otwórz go lokalnie. Wybierz **Polski**, **Wstaw przykład**, a następnie **Prompt do Fusion** lub **Prompt do Blendera**. Przygotowanie promptu nie wymaga drukarki ani klucza API.
